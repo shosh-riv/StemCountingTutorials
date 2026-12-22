@@ -1,0 +1,19 @@
+Stem Counter 1.0.0
+date              : 2026-10-26T19:36:10
+computer          : Windows 11 (AMD64)
+photos folder     : C:\Users\linne\Documents\Work\Selbstständig\GRIM_STIM\01_Code\Tutorials\Dataset\Data_KZ_stems\test
+sub-folders       : not searched
+crop              : kernza - Kernza (intermediate wheatgrass)
+confidence        : 0.56
+overlap check     : 0.50
+tiles             : 640 px, 50% overlap
+model file        : yolo26_kernza_fr80000_ep1250000_lr10_box90000_cls5000_dfl11000_best.onnx
+made from weights : yolo26_kernza_fr80000_ep1250000_lr10_box90000_cls5000_dfl11000_best.pt
+model sha256      : ffc6142604d5a59c760fa4e56d8499dd4bb4f91b11d5b4358bf58e78f2bb8fd6
+onnxruntime       : 1.25.0
+photos found      : 50
+photos counted    : 50
+photos failed     : 0
+stopped early     : no
+time taken        : 2.1 minutes
+results           : stem_counts_2026-10-26_19-34-04.csv
